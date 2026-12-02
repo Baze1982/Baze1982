@@ -1,16 +1,60 @@
-## Hi there 👋
+# Baze — Engineering Profile
 
-<!--
-**Baze1982/Baze1982** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Semiconductor engineer based in Japan with 23 years of professional experience in the semiconductor industry, including:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- EDA and engineering workflow development
+- Engineering tool introduction and integration
+- Development environment improvement
+- Field application engineering and technical support
+
+## Current Interests
+
+- AI-assisted engineering
+- AI agent orchestration
+- Engineering productivity
+- Development infrastructure
+- Persistent knowledge management
+- Engineering workflow automation
+- Quality assurance and independent review
+- System integration
+
+## Personal Research & Development
+
+I am currently exploring an integrated personal AI-assisted
+engineering environment covering:
+
+- Common skill architecture
+- Information collection and analysis
+- Persistent knowledge management
+- Project management
+- Development environment management
+- Project handoff and continuity management
+- Configuration management and traceability
+- Independent review and qualification
+
+These activities are personal research and development projects.
+
+## Engineering Philosophy
+
+- Being good at coding and being good at engineering are not the same thing.
+- High utilization does not necessarily mean high throughput.
+- Technical feasibility and operational necessity are different.
+- Quality assurance should improve engineering outcomes without unnecessary administrative overhead.
+- AI should reduce human workload, not increase it.
+
+## Technical Feedback
+
+- [Codex Is Good at Coding, but Struggles with Engineering — Issue #65088](https://github.com/openai/codex/issues/65088)
+
+## Technical Exchange
+
+I welcome discussions with engineers exploring similar challenges
+in AI-assisted engineering, agent orchestration, knowledge management,
+and engineering productivity.
+
+## Contact
+
+- Email: baze1982.tech@gmail.com
+- Location: Japan (UTC+9)
