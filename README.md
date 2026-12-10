@@ -36,16 +36,6 @@ engineering environment covering:
 
 These activities are personal research and development projects.
 
-### Featured Project — Personal AI-Assisted Engineering Infrastructure
-
-I am developing a governed AI-assisted engineering environment that applies methodologies from 23 years of semiconductor engineering experience to software development.
-
-The project focuses on role-based AI agent orchestration, human-in-the-loop governance, independent verification, configuration management, and reproducible development workflows.
-
-The infrastructure is being developed and validated incrementally, with documented results and clearly defined limitations.
-
-**[Explore the project — Architecture, Validation Results, and Technical Documentation](https://github.com/Baze1982/personal-ai-engineering-infrastructure)**
-
 ## Featured Projects
 
 ### AI Organization Architecture & Governance
