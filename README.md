@@ -46,6 +46,28 @@ The infrastructure is being developed and validated incrementally, with document
 
 **[Explore the project — Architecture, Validation Results, and Technical Documentation](https://github.com/Baze1982/personal-ai-engineering-infrastructure)**
 
+## Featured Projects
+
+### AI Organization Architecture & Governance
+
+A vendor-neutral architecture and governance framework for organized work using consumer-facing, browser-based AI services.
+
+The framework focuses on human decision authority, separation of organizational roles and execution permissions, external authoritative records, independent evaluation, and controlled work execution.
+
+Technical reports are available in both English and Japanese, with documented verification results and clearly defined limitations.
+
+[Explore the project — Architecture and Governance](https://github.com/Baze1982/ai-organization-architecture)
+
+### Personal AI-Assisted Engineering Infrastructure
+
+I am developing a governed AI-assisted engineering environment that applies methodologies from 23 years of semiconductor engineering experience to software development.
+
+The project focuses on role-based AI agent orchestration, human-in-the-loop governance, independent verification, configuration management, and reproducible development workflows.
+
+The infrastructure is being developed and validated incrementally, with documented results and clearly defined limitations.
+
+[Explore the project — Architecture, Validation Results, and Technical Documentation](https://github.com/Baze1982/personal-ai-engineering-infrastructure)
+
 ## Engineering Philosophy
 
 - Being good at coding and being good at engineering are not the same thing.
