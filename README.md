@@ -9,6 +9,18 @@ Semiconductor engineer based in Japan with 23 years of professional experience i
 - Development environment improvement
 - Field application engineering and technical support
 
+## From EDA to AAD, Toward ADA
+
+- **EDA — Electronic Design Automation**
+- **AAD — AI-Assisted Design**
+- **ADA — AI Design Automation**
+
+Building upon my semiconductor engineering experience, I am exploring the transition from AI-assisted design to AI-driven design automation.
+
+My ultimate goal is to establish autonomous AI engineering organizations that operate under human governance, with independent verification, quality assurance, and final human approval.
+
+AAD and ADA are used here as conceptual terms defining my research direction.
+
 ## Current Interests
 
 - AI-assisted engineering
