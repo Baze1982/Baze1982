@@ -50,6 +50,18 @@ These activities are personal research and development projects.
 
 ## Featured Projects
 
+### AI Communication Platform — Featured Development
+
+**PBX-inspired AI agent orchestration without MCP or direct LLM API calls.**
+
+My latest proof of concept combines a Python communication exchange bot, a Chrome extension, and SQLite-backed persistent queues to connect AI chats using extension-based addressing and controlled message routing.
+
+Rather than using AI for every operation, the design separates AI reasoning and message generation from deterministic communication control, aiming to minimize additional running costs and manual intervention.
+
+Limited live testing verified bidirectional chat-to-chat communication, queue management, reply delivery, and a user-initiated data round trip. Some recovery required human intervention; the remaining user-facing round trip and interoperability across AI environments are not yet verified.
+
+[Explore the AI Communication Platform — Development Report (English / 日本語)](https://github.com/Baze1982/ai-organization-architecture/tree/main/docs/communication-platform)
+
 ### AI Organization Architecture & Governance
 
 A vendor-neutral architecture and governance framework for organized work using consumer-facing, browser-based AI services.
