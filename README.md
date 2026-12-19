@@ -33,6 +33,8 @@ I now apply this experience to the architecture, development, and evaluation of 
 
 ### AI Communication Platform
 
+**Operational status (19 December 2026):** Automated communication with ChatGPT through the browser extension is paused pending review of compliance with applicable Terms of Use. The historical PoC results below remain unchanged. [Full status note](https://github.com/Baze1982/ai-organization-architecture/tree/main/docs/communication-platform).
+
 **PBX-inspired AI agent communication infrastructure without direct LLM API calls or MCP-based messaging.**
 
 A proof of concept combines a persistent Python exchange bot, a Chrome extension adapter, and SQLite-backed queues and state to connect browser-based AI chats. It separates AI reasoning and message generation from deterministic communication control.
