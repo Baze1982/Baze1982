@@ -36,11 +36,7 @@ These results reflect different local, isolated or observational evaluations. Th
 
 ## Research Direction — From EDA to AAD, Toward ADA
 
-```mermaid
-flowchart LR
-    E["EDA<br/>Electronic Design Automation"] --> A["AAD<br/>AI-Assisted Design"]
-    A --> D["ADA<br/>AI Design Automation"]
-```
+![Research direction: EDA (Electronic Design Automation) → AAD (AI-Assisted Design) → ADA (AI Design Automation)](assets/research-direction.png)
 
 My research explores how semiconductor engineering practices can inform the transition from human-led AI-assisted design to coordinated AI engineering under human governance.
 
